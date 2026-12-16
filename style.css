@@ -1,0 +1,135 @@
+/* Selector de elemento para el cuerpo de la página */
+body {
+  background-color: #eef2f6;
+  color: #1e293b;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  margin: 0;
+  padding: 24px;
+}
+
+/* Selector de elemento para etiquetas label */
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+/* Selector de elemento para campos de entrada y área de texto */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 15px;
+  color: #1e293b;
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+/* Selector de ID para el contenedor principal del formulario */
+#contenedor-formulario {
+  max-width: 620px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Selector de clase para el encabezado */
+.encabezado-form {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  padding: 24px;
+}
+
+.encabezado-form h1 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.descripcion-encabezado {
+  margin: 0;
+  font-size: 14px;
+  color: #dbeafe;
+}
+
+/* Selector de ID para el formulario */
+#formulario-registro {
+  padding: 24px;
+  background-color: #ffffff;
+}
+
+/* Selector de clase para cada grupo de campo */
+.grupo-campo {
+  margin-bottom: 18px;
+}
+
+/* Selector de ID para destacar la sección de intereses */
+#seccion-intereses {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.etiqueta-intereses {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.opciones-checkbox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.opcion-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #334155;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.opcion-item input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+  accent-color: #1d4ed8;
+}
+
+/* Selector de clase y de ID para el botón de envío */
+.acciones-form {
+  margin-top: 22px;
+  text-align: right;
+}
+
+#boton-enviar.btn-registro {
+  background-color: #0f766e;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  border: 2px solid #115e59;
+  border-radius: 6px;
+  padding: 11px 22px;
+  cursor: pointer;
+}
+
+#boton-enviar.btn-registro:hover {
+  background-color: #115e59;
+}
